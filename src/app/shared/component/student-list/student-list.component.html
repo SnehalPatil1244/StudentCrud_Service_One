@@ -19,7 +19,7 @@
                     <td>{{std.fname}}</td>
                     <td>{{std.lname}}</td>
                     <td>{{std.email}}</td>
-                    <td>{{std.isActive}}</td>
+                    <td>{{std.isActive ? 'Yes' : 'No'}}</td>
                     <td>{{std.contact}}</td>
                     <td class="text-center">
                         <button  (click)="onEdit(std)" mat-mini-fab color="primary"><mat-icon>edit</mat-icon></button>
